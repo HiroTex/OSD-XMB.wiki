@@ -80,7 +80,7 @@ OSD-XMB has an Art Database from where it can download images for your games. In
 
 You can also go to the [Game Art Database](https://github.com/HiroTex/OSD-XMB-ARTDB) directly and download your game's Art manually and copy them into the "ART" folder on your OSD-XMB assets directory.
 
-### Manually create Art files
+### Custom Art files
 
 You can place your own custom Art files for your games.  
 Following Sony's official image naming schemes, OSD-XMB let you customize these 3 files:
