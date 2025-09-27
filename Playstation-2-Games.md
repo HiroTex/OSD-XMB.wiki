@@ -49,7 +49,7 @@ OSD-XMB lets the user change some settings for _all_ games:
 - Debug Colors: Set if it should display Debug Colors to indicate checks and potential issues at the start of the games (forces argument `-dbc`).
 - GSM: Set if Progressive Mode should be set when launching games (forces argument `-gsm=fp`).
 
-To change this settings, go to "Game Settings" under the "Settings" category on the Main Menu.
+To change these settings, go to "Game Settings" under the "Settings" category on the Main Menu.
 
 ### Per-Game Settings
 
